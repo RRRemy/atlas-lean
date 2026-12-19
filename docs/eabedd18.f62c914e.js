@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkatlas_lean_website=self.webpackChunkatlas_lean_website||[]).push([[891],{2460:e=>{e.exports=JSON.parse('{"name":"atlas-wiki","id":"default"}')}}]);
